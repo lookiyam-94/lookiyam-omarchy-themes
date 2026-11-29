@@ -27,8 +27,8 @@ made up for these wallpapers and do not belong to any real brand.
 in by hand:
 
 ```bash
-git clone https://github.com/lookiyam-94/omarchy-lookiyam-themes
-cp -r omarchy-lookiyam-themes/themes/* ~/.config/omarchy/themes/
+git clone https://github.com/lookiyam-94/lookiyam-omarchy-themes
+cp -r lookiyam-omarchy-themes/themes/* ~/.config/omarchy/themes/
 omarchy theme set harbor       # or graphite, umbra, meridian, strata, northline, carbon, vesper, bramble
 ```
 
